@@ -59,8 +59,8 @@ module Submission refines Assignment {
   // TODO: add invariants, etc.AA
   method PancakeSort(a: array<int>)
     // postconditions copied from module Assignment
-    //ensures sorted(a, 0, a.Length)
-    //ensures multiset(a[..]) == multiset(old(a[..]))
+    ensures sorted(a, 0, a.Length)
+    ensures multiset(a[..]) == multiset(old(a[..]))
   {
     var size := a.Length;
     while size > 1
